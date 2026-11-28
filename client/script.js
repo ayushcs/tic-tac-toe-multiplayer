@@ -1,5 +1,5 @@
 // script.js
-const socket = io(); // placeholder, will be replaced with Netlify URL later
+const socket = io('http://tic-tac-toe-5638.netlify.app'); // Netlify server
 
 let isHost = false;
 let roomId = null;
